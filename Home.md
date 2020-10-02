@@ -5,6 +5,7 @@
 默认的密码是`baobao`，登陆密码和root密码都一样，进入系统后可自行修改。
 
 UEFI版本已带有2G的swap分区，主分区有10G，刷入后可以直接更新使用，同时支持BIOS启动，不够用（剩余空间不足1G）时再做扩容操作即可。
+BIOS版本已带有512M的swap分区，主分区有6G，刷入后可以直接更新使用，不够用（剩余空间不足1G）时再做扩容操作即可。
 
 ## UEFI版本
 
@@ -13,3 +14,5 @@ UEFI版本已带有2G的swap分区，主分区有10G，刷入后可以直接更�
 - [kubuntu 20.04.1](https://github.com/Baobaobear/linux_image/releases/tag/ubuntu20.04full)
 
 ## BIOS版本
+
+- [Bunsenlabs20200802](https://github.com/Baobaobear/linux_image/releases/tag/Bunsenlabs20200802)
